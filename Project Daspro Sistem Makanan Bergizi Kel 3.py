@@ -1,3 +1,5 @@
+#comit : Yossy Viranda Hastuti
+
 import random
 
 # =====================================
