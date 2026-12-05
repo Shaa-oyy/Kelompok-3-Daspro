@@ -1,5 +1,5 @@
 #comit : Yossy Viranda Hastuti
-
+#comit : Atikah Rahma Yoandra
 import random
 
 # =====================================
@@ -231,6 +231,7 @@ def informasi_gizi():
 
     for nama in gizi:
         print(nama, ":", gizi[nama])
+
 
 
 # 10. PENCARIAN MENU
