@@ -10,7 +10,6 @@ import random
 
 
 # 1. DATA MENU MAKANAN
-
 data_menu = {
     "Sarapan Pagi": [
         ["Oatmeal Pisang", "Oatmeal, pisang, dan susu", 330, 10,
