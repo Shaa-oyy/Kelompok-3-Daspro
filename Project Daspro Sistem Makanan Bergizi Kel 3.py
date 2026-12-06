@@ -1,5 +1,6 @@
 #comit : Yossy Viranda Hastuti
 #comit : Atikah Rahma Yoandra
+
 import random
 
 # =====================================
